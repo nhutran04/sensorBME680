@@ -1,0 +1,11 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	4
+../Core/Src/main.c:32:5:_write	2
+../Core/Src/main.c:82:5:main	11
+../Core/Src/main.c:230:6:SystemClock_Config	3
+../Core/Src/main.c:276:13:MX_I2C3_Init	2
+../Core/Src/main.c:310:13:MX_GPIO_Init	1
+../Core/Src/main.c:362:8:user_i2c_read	1
+../Core/Src/main.c:368:8:user_i2c_write	1
+../Core/Src/main.c:374:6:user_delay_ms	1
+../Core/Src/main.c:379:6:I2C_Scan	3
+../Core/Src/main.c:409:6:Error_Handler	1
